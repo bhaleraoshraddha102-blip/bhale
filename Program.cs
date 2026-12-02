@@ -12,6 +12,7 @@ namespace MyApp
         {
 
             Console.WriteLine("hellow world!");
+            Console.WriteLine("Employee Module Started");
             Console.ReadLine();
                 
         }
